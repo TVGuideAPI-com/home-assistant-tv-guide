@@ -1,0 +1,25 @@
+# Only for the tests. Home Assistant reads custom_components/tvguideapi by itself.
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "home-assistant-tv-guide"
+version = "1.0.0"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = ["aiohttp>=3.9"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+# A Home Assistant to test in, with the Bluetooth part that version was made for.
+home-assistant = ["pytest-homeassistant-custom-component==0.13.375", "habluetooth==7.1.2"]
+
+[tool.setuptools]
+packages = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+filterwarnings = ["ignore::pytest.PytestConfigWarning"]

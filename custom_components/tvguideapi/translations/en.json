@@ -1,0 +1,128 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "TV Guide",
+        "description": "Paste your key from [your account]({account}). What is on now needs a [paid plan]({plans}).",
+        "data": {
+          "api_key": "API key"
+        }
+      },
+      "reauth_confirm": {
+        "title": "The key stopped working",
+        "description": "Paste a new key from [your account]({account}).",
+        "data": {
+          "api_key": "API key"
+        }
+      },
+      "find": {
+        "title": "Find a channel",
+        "description": "Type part of its name, such as BBC One. Chosen so far: {chosen}",
+        "data": {
+          "name": "Name",
+          "country": "Country"
+        }
+      },
+      "pick": {
+        "title": "Choose channels",
+        "description": "Tick the ones you want.",
+        "data": {
+          "channels": "Channels",
+          "more": "Look for another channel after this"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "That key does not work. Copy it again from your account.",
+      "free_key": "A free key reads yesterday only. What is on now needs a paid plan.",
+      "too_many": "Too many calls just now. Try again in a minute.",
+      "cannot_connect": "The TV Guide API could not be reached. Try again.",
+      "none_found": "No channel has that name. Try less of it, or another country.",
+      "none_chosen": "Choose at least one channel."
+    },
+    "abort": {
+      "already_configured": "This key is already set up. Add channels with Configure.",
+      "reauth_successful": "The new key works."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Channels",
+        "menu_options": {
+          "find": "Add a channel",
+          "remove": "Remove channels"
+        }
+      },
+      "find": {
+        "title": "Find a channel",
+        "description": "Type part of its name, such as BBC One. Chosen so far: {chosen}",
+        "data": {
+          "name": "Name",
+          "country": "Country"
+        }
+      },
+      "pick": {
+        "title": "Choose channels",
+        "description": "Tick the ones you want.",
+        "data": {
+          "channels": "Channels",
+          "more": "Look for another channel after this"
+        }
+      },
+      "remove": {
+        "title": "Remove channels",
+        "description": "Tick the ones to remove.",
+        "data": {
+          "channels": "Channels"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "That key does not work. Copy it again from your account.",
+      "free_key": "A free key reads yesterday only. What is on now needs a paid plan.",
+      "too_many": "Too many calls just now. Try again in a minute.",
+      "cannot_connect": "The TV Guide API could not be reached. Try again.",
+      "none_found": "No channel has that name. Try less of it, or another country.",
+      "none_chosen": "Choose at least one channel."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "now": {
+        "state_attributes": {
+          "next_title": {
+            "name": "Next"
+          },
+          "next_start": {
+            "name": "Next starts"
+          },
+          "next_episode": {
+            "name": "Next episode"
+          },
+          "episode": {
+            "name": "Episode"
+          },
+          "description": {
+            "name": "Description"
+          },
+          "start": {
+            "name": "Started"
+          },
+          "end": {
+            "name": "Ends"
+          },
+          "new": {
+            "name": "New"
+          },
+          "repeat": {
+            "name": "Repeat"
+          },
+          "channel_id": {
+            "name": "Channel id"
+          }
+        }
+      }
+    }
+  }
+}

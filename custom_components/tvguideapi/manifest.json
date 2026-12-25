@@ -1,0 +1,13 @@
+{
+  "domain": "tvguideapi",
+  "name": "TV Guide",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/TVGuideAPI-com/home-assistant-tv-guide",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/TVGuideAPI-com/home-assistant-tv-guide/issues",
+  "loggers": ["custom_components.tvguideapi"],
+  "requirements": [],
+  "version": "1.0.0"
+}

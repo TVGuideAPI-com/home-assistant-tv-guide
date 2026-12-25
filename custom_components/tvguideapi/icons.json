@@ -1,0 +1,14 @@
+{
+  "entity": {
+    "sensor": {
+      "now": {
+        "default": "mdi:television-classic"
+      }
+    },
+    "calendar": {
+      "guide": {
+        "default": "mdi:television-guide"
+      }
+    }
+  }
+}
